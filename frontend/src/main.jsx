@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://sentinel-api-security.onrender.com";
 
 const navigation = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
