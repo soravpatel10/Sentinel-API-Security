@@ -1,5 +1,19 @@
+# macOS
 .DS_Store
+
+# Environment
 .env
 .venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# Frontend
 node_modules/
 dist/
